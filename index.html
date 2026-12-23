@@ -69,52 +69,44 @@
 
 <h2>3. Catégories de données concernées</h2>
 
-<p>Selon les fonctionnalités utilisées, l'application peut conserver :</p>
+<p>Selon les outils utilisés, l'application enregistre localement :</p>
 
 <ul>
-    <li>Des données relatives au bien-être et à la santé : humeur, anxiété, sommeil, fatigue, motivation, estime de soi, sentiment de maîtrise, émotions, activité physique, temps passé à l'extérieur, alcool, tabac, appétit, médicaments et effets secondaires, consultations professionnelles.</li>
-    <li>Des informations personnelles : observations, événements marquants, notes et informations relatives à la vie privée ou intime.</li>
-    <li>Des fichiers, documents et enregistrements audio importés, ainsi que des contacts sélectionnés par l'utilisateur.</li>
-    <li>Des paramètres de l'application : langue, préférences, questions personnalisées, paramètres de sécurité et préférences de notification.</li>
+    <li>Des indicateurs de bien-être quotidien : humeur générale, niveau de stress, sommeil, énergie, motivation, estime personnelle, émotions, activités physiques, sorties, alimentation et habitudes de vie.</li>
+    <li>Des contenus personnels : réflexions, moments clés, journal intime et notes sur votre parcours.</li>
+    <li>Des médias et contacts : documents ou pistes audio ajoutés, enregistrements vocaux effectués dans l'outil et contacts choisis manuellement.</li>
+    <li>Des réglages : langue, thèmes, questions sur mesure, code PIN et rappels.</li>
 </ul>
 
-<p>Les questions et champs de renseignement sont facultatifs, sauf indication contraire.</p>
+<p>Toutes ces rubriques restent optionnelles.</p>
 
 <h2>4. Finalités du traitement</h2>
 
-<p>Les données sont utilisées uniquement pour permettre le fonctionnement des fonctionnalités de l'application : suivi personnel, historique, tendances et corrélations, prise de notes, outils personnels, importation de fichiers, exportations CSV et PDF, rappels et protection facultative par code PIN.</p>
+<p>Les données servent uniquement au fonctionnement de l'application : journal intime, graphiques d'évolution, prise de notes, boîte à outils, importation de fichiers, exports CSV et PDF, rappels locaux et verrouillage optionnel par code PIN.</p>
 
-<p>Les données ne sont utilisées à aucune fin publicitaire, de profilage commercial, de revente ou de transmission commerciale à des tiers.</p>
+<p>Aucune donnée n'est exploitée à des fins publicitaires, commerciales ou de profilage.</p>
 
 <h2>5. Sécurité des données</h2>
 
-<p>L'application met en œuvre des mesures techniques destinées à protéger les informations conservées localement.</p>
+<p>L'application protège les informations enregistrées sur l'appareil :</p>
 
-<p>La base de données est protégée au moyen de SQLCipher. Les clés de chiffrement sont protégées par le système Android Keystore.</p>
+<ul>
+    <li>La base de données locale est chiffrée avec SQLCipher et Android Keystore.</li>
+    <li>Les fichiers importés et les enregistrements vocaux sont chiffrés en AES-256-GCM via Android Keystore.</li>
+    <li>Certains réglages et notes simples sont stockés dans le répertoire privé Android de l'application.</li>
+    <li>Le code PIN optionnel est enregistré uniquement sous forme d'empreinte hachée sécurisée.</li>
+    <li>La sauvegarde automatique Android (Cloud Backup) est désactivée.</li>
+</ul>
 
-<p>Les documents et fichiers audio importés sont chiffrés au moyen d'AES-256-GCM, avec des clés protégées par Android Keystore.</p>
+<p>Aucune protection n'étant infaillible, il est conseillé d'exporter régulièrement vos données pour éviter toute perte liée à une panne matérielle.</p>
 
-<p>Certaines préférences et notes sont conservées dans l'espace privé de l'application sans chiffrement individuel de chaque fichier.</p>
+<h2>6. Médias, microphone et contacts</h2>
 
-<p>La fonctionnalité de code PIN est facultative et désactivée par défaut. Lorsqu'elle est activée, le code PIN est conservé sous une forme dérivée au moyen d'un mécanisme de hachage sécurisé.</p>
-
-<p>La sauvegarde Android est désactivée pour l'application.</p>
-
-<p>Aucune mesure de sécurité ne peut garantir une protection absolue. Une perte de données reste possible, notamment en cas de panne ou de détérioration de l'appareil.</p>
-
-<h2>6. Importation de fichiers et sélection de contacts</h2>
-
-<p>Les fichiers sont importés uniquement à la suite d'une action volontaire de l'utilisateur, au moyen des mécanismes de sélection proposés par Android.</p>
-
-<p>L'application ne procède à aucune collecte générale des contacts. Seuls les contacts expressément sélectionnés par l'utilisateur sont concernés.</p>
-
-<p>Les fichiers importés sont conservés dans l'espace privé de l'application et chiffrés conformément aux fonctionnalités mises en œuvre.</p>
-
-<p>Des caches temporaires peuvent être créés et sont soumis aux mécanismes de nettoyage de l'application.</p>
-
-<p>Lorsqu'un document est ouvert dans une autre application, celle-ci peut conserver sa propre copie. L'éditeur ne maîtrise ni le fonctionnement ni les pratiques de conservation des applications tierces.</p>
-
-<p>Les contacts sélectionnés ne sont pas transmis à l'éditeur.</p>
+<ul>
+    <li><strong>Microphone :</strong> L'accès au micro s'active uniquement lorsque vous appuyez manuellement sur le bouton d'enregistrement vocal. Les pistes audio sont chiffrées et restent exclusivement sur votre téléphone.</li>
+    <li><strong>Fichiers externes :</strong> L'importation utilise le sélecteur officiel d'Android. Les fichiers ajoutés rejoignent l'espace chiffré de l'application. Des fichiers temporaires peuvent être créés puis nettoyés automatiquement. Si vous ouvrez un fichier dans une application externe, cette dernière applique ses propres règles de confidentialité.</li>
+    <li><strong>Contacts :</strong> L'application n'aspire jamais votre répertoire. Seuls les contacts que vous choisissez manuellement sont conservés en local, sans aucune transmission externe.</li>
+</ul>
 
 <h2>7. Exportation des données</h2>
 
