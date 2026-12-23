@@ -68,52 +68,44 @@
 
 <h2>3. Categories of data concerned</h2>
 
-<p>Depending on the features used, the application may store:</p>
+<p>Depending on the features used, the application stores locally:</p>
 
 <ul>
-  <li>Well-being and health-related information: mood, anxiety, sleep, fatigue, motivation, self-esteem, sense of control, emotions, physical activity, time spent outdoors, alcohol, tobacco, appetite, medication and side effects, and professional consultations.</li>
-  <li>Personal information: observations, significant events, notes and information relating to private or intimate life.</li>
-  <li>Imported files and documents, audio recordings and contacts selected by the user.</li>
-  <li>Application settings: language, preferences, customised questions, security settings and notification preferences.</li>
+  <li>Daily well-being indicators: general mood, stress levels, sleep, energy, motivation, self-esteem, emotions, physical activities, time spent outdoors, diet, and daily habits.</li>
+  <li>Personal content: reflections, key moments, journal entries, and notes on your personal journey.</li>
+  <li>Media and contacts: added documents or audio tracks, voice recordings made within the app, and manually selected contacts.</li>
+  <li>Application settings: language, themes, customised questions, PIN code, and reminders.</li>
 </ul>
 
-<p>Questions and information fields are optional unless otherwise indicated.</p>
+<p>All of these fields remain optional.</p>
 
 <h2>4. Purposes of processing</h2>
 
-<p>Data is used solely to provide the application's features, including personal tracking, history, trends and correlations, note-taking, personal tools, file import, CSV and PDF exports, reminders and optional PIN protection.</p>
+<p>Data is used solely to operate the application's features: personal journaling, progress charts, note-taking, personal toolbox, file imports, CSV and PDF exports, local reminders, and optional PIN lock.</p>
 
-<p>Data is not used for advertising, commercial profiling, resale or commercial transmission to third parties.</p>
+<p>No data is used for advertising, commercial profiling, or marketing purposes.</p>
 
 <h2>5. Data security</h2>
 
-<p>The application implements technical measures intended to protect locally stored information.</p>
+<p>The application protects the information stored on your device:</p>
 
-<p>The database is protected using SQLCipher. Encryption keys are protected through the Android Keystore system.</p>
+<ul>
+  <li>The local database is encrypted using SQLCipher and Android Keystore.</li>
+  <li>Imported files and voice recordings are encrypted using AES-256-GCM via Android Keystore.</li>
+  <li>Certain settings and simple notes are stored in the application's private Android directory.</li>
+  <li>The optional PIN code is stored solely as a secure cryptographic hash.</li>
+  <li>Automatic Android Cloud Backup is disabled.</li>
+</ul>
 
-<p>Imported documents and audio files are encrypted using AES-256-GCM, with keys protected through Android Keystore.</p>
+<p>Since no protection is infallible, we recommend regularly exporting your data to prevent loss due to hardware failure.</p>
 
-<p>Certain preferences and notes are stored in the application's private storage without individual file-level encryption.</p>
+<h2>6. Media, microphone, and contacts</h2>
 
-<p>The PIN feature is optional and disabled by default. When enabled, the PIN is stored in derived form using secure hashing.</p>
-
-<p>Android backup is disabled for the application.</p>
-
-<p>No security measure can guarantee absolute protection. Data may be lost, including in the event of device failure or damage.</p>
-
-<h2>6. Importing files and selecting contacts</h2>
-
-<p>Files are imported only following an action by the user through Android's file-selection mechanisms.</p>
-
-<p>The application does not perform general collection of contacts. Only contacts expressly selected by the user are concerned.</p>
-
-<p>Imported files are stored in the application's private area and encrypted according to the application's features.</p>
-
-<p>Temporary caches may be created and are subject to the application's cleaning mechanisms.</p>
-
-<p>If a document is opened in another application, that application may retain its own copy. The publisher has no control over the operation or retention practices of third-party applications.</p>
-
-<p>Selected contacts are not transmitted to the publisher.</p>
+<ul>
+  <li><strong>Microphone:</strong> Microphone access is activated only when you manually tap the voice recording button. Audio tracks are encrypted and remain exclusively on your phone.</li>
+  <li><strong>External files:</strong> Importing uses the official Android file picker. Added files are placed into the application's encrypted storage. Temporary files may be created and automatically purged. If you open a file in an external app, that app applies its own privacy rules.</li>
+  <li><strong>Contacts:</strong> The application never scrapes your address book. Only the contacts you manually select are saved locally, with no external transmission.</li>
+</ul>
 
 <h2>7. Exporting data</h2>
 
